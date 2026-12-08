@@ -1,0 +1,16 @@
+google
+matplotlib==3.10.0
+numpy==2.4.6
+pandas==2.2.3
+pymorphy3==2.0.6
+rank_bm25
+sentence_transformers==5.7.0
+session_info==v1.0.1
+sklearn==1.6.1
+torch==2.14.1+cpu
+tqdm==4.67.3
+transformers==5.24.1
+IPython==7.34.0
+jupyter_client==7.4.9
+jupyter_core==5.9.1
+notebook==6.5.7
